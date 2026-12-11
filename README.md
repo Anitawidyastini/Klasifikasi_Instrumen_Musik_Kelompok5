@@ -58,7 +58,7 @@ Klasifikasi_Instrumen_Musik_Kelompok5/
 ├── evaluasi_test.py
 ├── evaluasi_mel_test.py
 │
-├── dataset/                         # Dataset (tidak disertakan)
+├── dataset/      
 │   ├── Acoustic_Guitar/
 │   ├── Bass_Guitar/
 │   └── Banjo/
